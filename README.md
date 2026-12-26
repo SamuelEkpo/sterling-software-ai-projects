@@ -1,2 +1,22 @@
-# sterling-software-ai-projects
-Private repository for Sterling Technologies upcoming and new software and AI projects
+# Sterling Software & AI Projects
+
+Private repository for Sterling Technologies' upcoming and new software and AI projects.
+
+## Structure
+
+- `software/` — software projects (web apps, platforms, tools, automation)
+- `ai/` — AI projects (agents, models, AI-powered products)
+- `docs/` — shared documentation, specs and project notes
+
+## How we work
+
+- One folder per project, named in kebab-case (e.g. `software/project-name/`).
+- Each project folder carries its own `README.md` describing what it is, its status (planned / in development / live), and how to run it.
+- Finished work is committed and pushed — no local-only changes left hanging.
+- Secrets never go in this repository: no API keys, passwords or tokens in code, commits or docs. Use environment variables and the team's secure storage.
+
+## About Sterling Technologies
+
+Sterling Technologies is an innovative technology company specialising in AI engineering, intelligent automation, technology education, and technology consultancy. We empower businesses and individuals through innovative solutions, practical knowledge, and intelligent technologies that drive efficiency, growth, and digital transformation.
+
+*Engineering Intelligence. Empowering Innovation.*
