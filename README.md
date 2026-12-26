@@ -1,6 +1,6 @@
 # Sterling Software & AI Projects
 
-Private repository for Sterling Technologies' upcoming and new software and AI projects.
+Public repository for Sterling Technologies' upcoming and new software and AI projects.
 
 ## Structure
 
