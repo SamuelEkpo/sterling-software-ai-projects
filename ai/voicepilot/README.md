@@ -17,7 +17,8 @@ Android-first voice assistant built with Expo / React Native. It listens while t
 
 1. EAS preview APK build on the owner's Expo account.
 2. Install and test on a Galaxy A32 (microphone, notifications, tile/widget, voice commands).
-3. Planned later: contact lookup by name, weather forecast, encrypted local storage.
+3. Cross-device compatibility over time: broaden beyond the first Android phone to other mobile devices and laptops (web/desktop), keeping the same voice commands, confirmations and privacy rules on each platform.
+4. Planned later: contact lookup by name, weather forecast, encrypted local storage.
 
 ## About Sterling Technologies
 
