@@ -8,6 +8,10 @@ Public repository for Sterling Technologies' upcoming and new software and AI pr
 - `ai/` — AI projects (agents, models, AI-powered products)
 - `docs/` — shared documentation, specs and project notes
 
+## Upcoming projects
+
+- [VoicePilot](ai/voicepilot/) — Android-first AI voice assistant (Expo / React Native). Status: in development; source tested locally, APK build and on-device test to come.
+
 ## How we work
 
 - One folder per project, named in kebab-case (e.g. `software/project-name/`).
