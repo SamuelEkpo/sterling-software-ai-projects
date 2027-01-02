@@ -8,6 +8,10 @@ Public repository for Sterling Technologies' upcoming and new software and AI pr
 - `ai/` — AI projects (agents, models, AI-powered products)
 - `docs/` — shared documentation, specs and project notes
 
+## Live projects
+
+- [Muse Liquidation Hunter](software/muse-liquidation-hunter/) — dense dark trading-style dashboard (particle torus, wallet/payoff heatmap, entanglement map, Hawkes intensity, exit simulator, score ladder, order-flow imbalance, trade tape, agent log). Status: live demo — **paper / synthetic data only, no real trading, not financial advice**. Live: https://samuelekpo.github.io/muse-liquidation-hunter/ · Source: https://github.com/SamuelEkpo/muse-liquidation-hunter
+
 ## Upcoming projects
 
 - [VoicePilot](ai/voicepilot/) — Android-first AI voice assistant (Expo / React Native). Status: in development; source tested locally, APK build and on-device test to come.
